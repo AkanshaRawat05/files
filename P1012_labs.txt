@@ -1,0 +1,34 @@
+================================================================
+HERITAGE CLINICAL LABORATORIES  —  LABORATORY REPORT
+================================================================
+
+Performing Lab:       Heritage Clinical Laboratories
+Accreditation:        CAP / CLIA #38D5519064
+Patient ID:           P1012
+Patient Name:         David Chen
+Date of Birth:        1992-06-03
+Sex:                  Male
+Ordering Physician:   Dr. Alan Whitfield, MD
+Specimen Collected:   2026-08-03
+Reported:             2026-08-04
+Report Language:      English
+
+----------------------------------------------------------------
+LABORATORY RESULTS
+----------------------------------------------------------------
+Test              | Result             | Units    | Reference Range | Flag
+Urinalysis        | positive nitrites  | -        | negative        | ABNORMAL
+Urine Leukocytes  | 3+                 | -        | negative        | HIGH
+WBC               | 9.1                | x10^9/L  | 4.0 - 11.0      | NORMAL
+Creatinine        | 0.9                | mg/dL    | 0.6 - 1.1       | NORMAL
+Potassium         | 4.1                | mmol/L   | 3.5 - 5.1       | NORMAL
+
+----------------------------------------------------------------
+ABNORMAL LAB FINDINGS
+----------------------------------------------------------------
+Urinalysis positive nitrites - Action: antibiotic course completed
+Urine leukocytes 3+ - Action: resolved with Nitrofurantoin; no repeat culture needed
+
+================================================================
+End of Laboratory Report — Heritage Clinical Laboratories
+================================================================

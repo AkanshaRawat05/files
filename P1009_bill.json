@@ -1,0 +1,63 @@
+{
+  "bill_id": "BILL-2026-1009",
+  "patient_id": "P1009",
+  "patient_name": "Amir Khan",
+  "vendor_name": "St. Marian Regional Medical Center",
+  "bill_title": "Hospital Bill — Statement of Charges",
+  "issue_date": "2026-08-06",
+  "due_date": "2026-09-05",
+  "currency": "USD",
+  "payment_status": "UNPAID",
+  "payment_method": "Insurance pre-authorisation pending",
+  "notes": "Balance outstanding at discharge; insurer approval not yet received.",
+  "insurance_guarantee_letter": false,
+  "line_items": [
+    {
+      "item_code": "ROOM-WARD",
+      "description": "Ward bed (5 nights)",
+      "qty": 5,
+      "unit_price": 350.0,
+      "total": 1750.0
+    },
+    {
+      "item_code": "PHARM-TIOT",
+      "description": "Tiotropium 18 mcg, 30 capsules",
+      "qty": 30,
+      "unit_price": 2.4,
+      "total": 72.0
+    },
+    {
+      "item_code": "PHARM-SALB",
+      "description": "Salbutamol rescue inhaler",
+      "qty": 1,
+      "unit_price": 18.5,
+      "total": 18.5
+    },
+    {
+      "item_code": "RESP-NEB",
+      "description": "Nebulisation therapy sessions",
+      "qty": 10,
+      "unit_price": 45.0,
+      "total": 450.0
+    },
+    {
+      "item_code": "LAB-CBC",
+      "description": "CBC, CRP and arterial blood gas",
+      "qty": 1,
+      "unit_price": 120.0,
+      "total": 120.0
+    },
+    {
+      "item_code": "PROF-MD",
+      "description": "Pulmonology attending physician fee",
+      "qty": 1,
+      "unit_price": 750.0,
+      "total": 750.0
+    }
+  ],
+  "subtotal": 3160.5,
+  "tax": 252.84,
+  "total_amount": 3413.34,
+  "language": "en",
+  "footer": "Payment outstanding. Settle the balance before the due date."
+}

@@ -1,0 +1,58 @@
+================================================================
+ST. MARIAN REGIONAL MEDICAL CENTER  —  DISCHARGE SUMMARY
+================================================================
+
+Patient ID:           P1009
+Patient Name:         Amir Khan
+Date of Birth:        1949-02-08
+Sex:                  Male
+Gender:               Male
+Age:                  77
+Address:              5 Ashgrove Terrace, Springfield, IL 62703
+Admission Date:       2026-08-01
+Discharge Date:       2026-08-06
+Ward:                 5C
+Bed No.:              22
+Service Line:         Pulmonology
+Attending Physician:  Dr. Naomi Osei, MD
+Consulting Doctors:   Dr. Osei (Pulmonology); Dr. Whitfield (Primary Care)
+Language of Record:   English
+Discharge OK:         YES
+Discharge Approved By: Dr. Naomi Osei, MD
+
+----------------------------------------------------------------
+DISCHARGE DIAGNOSIS
+----------------------------------------------------------------
+1. Chronic Obstructive Pulmonary Disease with acute exacerbation — ICD-10: J44.9
+
+----------------------------------------------------------------
+ALLERGIES
+----------------------------------------------------------------
+- NKDA (No Known Drug Allergies)
+
+----------------------------------------------------------------
+DISCHARGE PRESCRIPTIONS
+----------------------------------------------------------------
+Sl.No | Medicine Name | Strength | Dosage | Frequency | Route | Period | Remarks | Total Qty
+1 | Tiotropium | 18 mcg | 1 inhalation | QD | INHALATION | 30 days | Same time each morning | 30
+2 | Salbutamol | 2 puffs | 2 puffs | q4h PRN | INHALATION | 30 days | Rescue inhaler for breathlessness | 1
+
+----------------------------------------------------------------
+FOLLOW-UP APPOINTMENT
+----------------------------------------------------------------
+- Pulmonology clinic on 2026-08-18 with Dr. Osei.
+
+----------------------------------------------------------------
+DISCHARGE INSTRUCTIONS
+----------------------------------------------------------------
+- Home oxygen has been arranged at 2 L/min via nasal cannula overnight; the
+  supplier will deliver the concentrator on 2026-08-07.
+- Use the rescue inhaler for breathlessness and record how often it is needed.
+- White cell count was raised on admission; antibiotics were reviewed in hospital
+  and the course was completed before discharge.
+- Return to the ED for worsening breathlessness, chest pain, or confusion.
+- Pharmacist counseling completed for all medications at discharge.
+
+================================================================
+End of Document — generated 2026-08-06 16:40 IST
+================================================================

@@ -1,0 +1,35 @@
+================================================================
+HERITAGE CLINICAL LABORATORIES  —  LABORATORY REPORT
+================================================================
+
+Performing Lab:       Heritage Clinical Laboratories
+Accreditation:        CAP / CLIA #38D5519064
+Patient ID:           P1009
+Patient Name:         Amir Khan
+Date of Birth:        1949-02-08
+Sex:                  Male
+Ordering Physician:   Dr. Naomi Osei, MD
+Specimen Collected:   2026-08-05
+Reported:             2026-08-06
+Report Language:      English
+
+----------------------------------------------------------------
+LABORATORY RESULTS
+----------------------------------------------------------------
+Test        | Result | Units    | Reference Range | Flag
+SpO2        | 88     | % RA     | 94 - 100        | LOW
+WBC         | 12.5   | x10^9/L  | 4.0 - 11.0      | HIGH
+CRP         | 48     | mg/L     | < 5             | HIGH
+Creatinine  | 1.0    | mg/dL    | 0.6 - 1.1       | NORMAL
+Potassium   | 4.4    | mmol/L   | 3.5 - 5.1       | NORMAL
+
+----------------------------------------------------------------
+ABNORMAL LAB FINDINGS
+----------------------------------------------------------------
+SpO2 88 % RA - Action: home oxygen
+WBC 12.5 x10^9/L - Action: antibiotic review
+CRP 48 mg/L - Action: trending down on treatment; recheck at Pulmonology follow-up
+
+================================================================
+End of Laboratory Report — Heritage Clinical Laboratories
+================================================================

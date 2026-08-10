@@ -1,0 +1,57 @@
+================================================================
+ST. MARIAN REGIONAL MEDICAL CENTER  —  DISCHARGE SUMMARY
+================================================================
+
+Patient ID:           P1012
+Patient Name:         David Chen
+Date of Birth:        1992-06-03
+Sex:                  Male
+Gender:               Male
+Age:                  34
+Address:              12 Waverley Court, Apt 4B, Springfield, IL 62711
+Admission Date:       2026-08-03
+Discharge Date:       2026-08-05
+Ward:                 2A
+Bed No.:              07
+Service Line:         General Medicine
+Attending Physician:  Dr. Alan Whitfield, MD
+Consulting Doctors:   Dr. Whitfield (Primary Care)
+Language of Record:   English
+Discharge OK:         YES
+Discharge Approved By: Dr. Alan Whitfield, MD
+
+----------------------------------------------------------------
+DISCHARGE DIAGNOSIS
+----------------------------------------------------------------
+1. Acute uncomplicated urinary tract infection — ICD-10: N39.0
+
+----------------------------------------------------------------
+ALLERGIES
+----------------------------------------------------------------
+- NKDA (No Known Drug Allergies)
+
+----------------------------------------------------------------
+DISCHARGE PRESCRIPTIONS
+----------------------------------------------------------------
+Sl.No | Medicine Name | Strength | Dosage | Frequency | Route | Period | Remarks | Total Qty
+1 | Nitrofurantoin | 100 mg | 1 capsule | BID | ORAL | 5 days | Take with food; complete the full course | 10
+2 | Acetaminophen | 500 mg | 1 tablet | q6h PRN | ORAL | 5 days | For pain or fever; max 4 g in 24 hours | 20
+
+----------------------------------------------------------------
+FOLLOW-UP APPOINTMENT
+----------------------------------------------------------------
+- PCP follow-up on 2026-08-14 with Dr. Whitfield.
+
+----------------------------------------------------------------
+DISCHARGE INSTRUCTIONS
+----------------------------------------------------------------
+- Drink at least 2 litres of water daily until the course is finished.
+- Complete the full 5-day Nitrofurantoin course even if symptoms settle earlier.
+- Urinalysis showed positive nitrites; the antibiotic course completed in hospital
+  addresses this and no repeat culture is required unless symptoms return.
+- Return to the ED for fever above 38.5 C, flank pain, or vomiting.
+- Pharmacist counseling completed for all medications at discharge.
+
+================================================================
+End of Document — generated 2026-08-05 11:20 IST
+================================================================
